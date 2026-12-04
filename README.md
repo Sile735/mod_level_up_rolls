@@ -25,6 +25,9 @@ Put the zip (unextracted) into the game's `data` folder. Safe to add to or remov
 
 ## Changelog
 
+**1.0.2**
+- The icons sit a little higher and further right, on the corner of the button, so they do not cover the number
+
 **1.0.1**
 - The icons sit exactly in the top right corner of the button
 

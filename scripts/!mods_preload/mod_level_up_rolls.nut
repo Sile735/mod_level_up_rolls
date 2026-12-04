@@ -5,7 +5,7 @@
 ::LevelUpRolls <- {
 	ID = "mod_level_up_rolls",
 	Name = "Level-Up Roll Icons",
-	Version = "1.0.1"	// keep in sync with the GitHub release tag
+	Version = "1.0.2"	// keep in sync with the GitHub release tag
 };
 
 ::LevelUpRolls.HooksMod <- ::Hooks.register(::LevelUpRolls.ID, ::LevelUpRolls.Version, ::LevelUpRolls.Name);

@@ -1,4 +1,4 @@
-/* Level-Up Roll Icons: a small icon in the top right corner of a stat's "+" button.
+/* Level-Up Roll Icons: a small icon on the top right corner of a stat's "+" button, sticking out a little so it does not cover the number.
    The game centers every image on these buttons (.button-8 > img: offsets 0 on all sides, margin auto, and other
    offsets while selected), so all of those are reset here. */
 .ui-control.button-8 > img.lur-roll-icon,
@@ -8,8 +8,8 @@
 	z-index: 20;
 	width: 1.2rem;
 	height: 1.2rem;
-	top: 0;
-	right: 0;
+	top: -0.5rem;
+	right: -0.5rem;
 	left: auto;
 	bottom: auto;
 	margin: 0;
