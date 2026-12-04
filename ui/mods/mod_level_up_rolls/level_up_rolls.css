@@ -1,0 +1,10 @@
+/* Level-Up Roll Icons: a small icon at the top right of a stat's "+" button */
+img.lur-roll-icon
+{
+	position: absolute;
+	z-index: 20;
+	width: 1.2rem;
+	height: 1.2rem;
+	top: -1.65rem;
+	left: 3.45rem;
+}
