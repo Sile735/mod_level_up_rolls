@@ -25,5 +25,8 @@ Put the zip (unextracted) into the game's `data` folder. Safe to add to or remov
 
 ## Changelog
 
+**1.0.1**
+- The icons sit exactly in the top right corner of the button
+
 **1.0.0**
 - First version
